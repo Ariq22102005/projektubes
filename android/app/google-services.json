@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "488502634981",
+    "project_id": "academix-app-2026",
+    "storage_bucket": "academix-app-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488502634981:android:b03cbd5355a18c7b77a70c",
+        "android_client_info": {
+          "package_name": "com.example.projektubes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJsGZDh5gFRsb7l-hAUvWIsGqoXTpsAyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
